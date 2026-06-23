@@ -1,0 +1,126 @@
+Yes. If you're strongest in Python, I'd do:
+
+Frontend
+Next.js (required because they specifically ask for React/Next.js)
+Backend
+Python + FastAPI
+Database
+PostgreSQL (Railway)
+Deployment
+Railway
+
+Architecture:
+
+Next.js Frontend
+      ↓
+FastAPI Backend
+      ↓
+Railway PostgreSQL
+
+Endpoints:
+
+POST /users
+GET  /users
+PUT  /users/{id}
+
+GET  /config
+PUT  /config
+
+Tables:
+
+users
+------
+id
+email
+password
+about_me
+street
+city
+state
+zip
+birthdate
+current_step
+
+config
+------
+component_name
+page_number
+
+For the interview, FastAPI is actually a strong choice because:
+
+Very fast to build
+Clean API design
+Easy validation with Pydantic
+Easy PostgreSQL integration via SQLAlchemy
+Shows backend expertise
+
+My recommendation:
+
+If time is limited (< 1 day):
+
+Next.js frontend
+FastAPI backend
+Railway Postgres
+Railway deployment
+
+That's a very solid full-stack startup stack and will look good to a CTO reviewing the exercise.
+
+is there anythug rekse mandoatory other than front front end
+
+No. Based on the exercise, the only technology requirement is the frontend must use React or Next.js. They explicitly say:
+
+"Please use some version or variation of React. React or NextJS are both perfectly fine to use."
+
+Everything else is flexible:
+
+Backend
+
+You can use:
+
+FastAPI (Python)
+Django
+Flask
+Node.js/Express
+NestJS
+Go
+Java Spring
+
+They literally say "Any!" backend framework is acceptable.
+
+Database
+
+You can use:
+
+PostgreSQL
+MySQL
+MongoDB
+Supabase
+Firebase
+
+The only restriction is:
+❌ No LocalStorage for persistence. Data must be stored in a backend database.
+
+Authentication
+
+Not required.
+In fact, they specifically say:
+
+/admin should not require authentication.
+Deployment
+
+Required:
+
+Deploy online (Railway, Render, Vercel, Heroku, etc.)
+OR
+Record a demo video.
+If I were doing this
+
+I'd use:
+
+Frontend: Next.js + Tailwind
+Backend: FastAPI
+Database: Railway PostgreSQL
+ORM: SQLAlchemy
+Deploy: Railway
+
+That satisfies every requirement while letting you code quickly in Python. The one thing I'd definitely implement beyond the minimum is resume-from-last-step onboarding, because the FAQ specifically calls it out as the ideal behavior and it will make your submission stand out.
